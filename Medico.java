@@ -45,8 +45,3 @@ public class Medico {
     public String getEmail() { return email; }
     public String getDireccion() { return direccion; }
 }
-public static void main(String[] args){
-    // Crear dos médicos de prueba con ID fijo
-    Medico medico1 = new Medico("M-01", "Dr. Juan Pérez", "Cardiología", "0987654321", "juan.perez@hospital.com", "Av. Principal 123");
-    Medico medico2 = new Medico("M-02", "Dra. María García", "Neurología", "0987654322", "maria.garcia@hospital.com", "Calle Secundaria 456");
-}
