@@ -3,16 +3,12 @@ package ec.edu.espol.proyecto.model;
 import java.time.LocalDateTime;
 
 public class Recarga {
-    private String idMedicamento;
-    private String nombreMedicamento;
     private int cantidadAgregada;
     private LocalDateTime fechaHora;
 
-    public Recarga(String idMedicamento, String nombreMedicamento, int cantidadAgregada) {
-        this.idMedicamento = idMedicamento;
-        this.nombreMedicamento = nombreMedicamento;
-        this.cantidadAgregada = cantidadAgregada;
+    public Recarga(LocalDateTime fehaHora, int cantidad ){
         this.fechaHora = LocalDateTime.now();
+        this.cantidadAgregada = cantidadAgregada;
     }
 
     // Getters
