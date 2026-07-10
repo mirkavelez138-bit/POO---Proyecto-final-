@@ -8,7 +8,7 @@ public class PerfilUsuario {
     private String userName;
     private String relacion;
     private String email;
-    private ArrayList<Recarga> historialRecargas = new ArrayList<>();
+    //private ArrayList<Recarga> historialRecargas = new ArrayList<>();
     private ArrayList<Medico> misMedicos = new ArrayList<>();
     private ArrayList<CitaMedica> misCitas = new ArrayList<>();
     private ArrayList<ActividadFisica> misActividades = new ArrayList<>();
@@ -28,9 +28,9 @@ public class PerfilUsuario {
     }
 
    
-    public ArrayList<Recarga> getHistorialRecargas() {
-        return historialRecargas;
-    }
+    //public ArrayList<Recarga> getHistorialRecargas() {
+      //  return historialRecargas;
+    //}
 
     public ArrayList<Medicamento> getMisMedicamentos() {
         return misMedicamentos;
