@@ -24,4 +24,11 @@ public class NotaSalud {
     public LocalDateTime getFechaHora() { return fechaHora; }
     public String getDescripcion() { return descripcion; }
     public void setDescripcion(String descripcion) { this.descripcion = descripcion; }
+
+    public String toString() {
+        return "NotaSalud{" +
+                "fechaHora=" + fechaHora +
+                ", descripcion='" + descripcion + '\'' +
+                '}';
+    }
 }
