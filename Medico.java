@@ -44,4 +44,25 @@ public class Medico {
     public String getTelefono() { return telefono; }
     public String getEmail() { return email; }
     public String getDireccion() { return direccion; }
+
+    public void setNombreCompleto(String nombreCompleto) { this.nombreCompleto = nombreCompleto; }
+    public void setEspecialidad(String especialidad) { this.especialidad = especialidad;}
+    public void setTelefono(String telefono) { this.telefono = telefono; }
+    public void setEmail(String email) { this.email = email; }
+    public void setDireccion(String direccion) { this.direccion = direccion; }
+    public void setIdMedico(String idMedico) { this.idMedico = idMedico; }
+    
+    public String toString() {
+        return "Medico{" +
+                "idMedico='" + idMedico + '\'' +
+                ", nombreCompleto='" + nombreCompleto + '\'' +
+                ", especialidad='" + especialidad + '\'' +
+                ", telefono='" + telefono + '\'' +
+                ", email='" + email + '\'' +
+                ", direccion='" + direccion + '\'' +
+                '}';
+    }
+
+
+
 }
