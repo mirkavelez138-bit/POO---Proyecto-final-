@@ -53,4 +53,18 @@ public class CitaMedica {
     public String getTitulo() { return titulo; }
     public Medico getMedicoAsignado() { return medicoAsignado; }
     public LocalDateTime getFechaHora() { return fechaHora; }
+
+    public void setTitulo(String titulo) { this.titulo = titulo; }
+    public void setMedicoAsignado(Medico medicoAsignado) { this.medicoAsignado = medicoAsignado; }
+    public void setFechaHora(LocalDateTime fechaHora) { this.fechaHora = fechaHora; }
+    public void setIdCita(String idCita) { this.idCita = idCita; }
+    
+    public String toString() {
+        return "CitaMedica{" +
+                "idCita='" + idCita + '\'' +
+                ", titulo='" + titulo + '\'' +
+                ", medicoAsignado=" + medicoAsignado +
+                ", fechaHora=" + fechaHora +
+                '}';
+    }
 }
